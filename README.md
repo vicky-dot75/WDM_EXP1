@@ -1,3 +1,4 @@
+
 ### EX1 Creation of Employee, Weather dataset in WEKA Data Mining and Analysis Tool and perform Preprocessing
 ### DATE: 
 ### AIM: 
@@ -54,6 +55,7 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1226" height="730" alt="Screenshot 2026-12-08 151748" src="https://github.com/user-attachments/assets/5fa78e3b-2501-4167-9d85-4aec87702857" />
 
 
 ### PREPROCESSING
@@ -75,6 +77,9 @@ rainy,75.0,80.0,false,yes
 14) Click on the Edit button, it shows a new Weather Table on Weka.
 
 ### OUTPUT:
+<img width="1218" height="725" alt="Screenshot 2026-12-08 151815" src="https://github.com/user-attachments/assets/500637ae-1874-43b8-ba96-1e6c3826010c" />
+
+
 
 ### 2) Remove -> Pre-Processing Technique:
 
@@ -92,6 +97,10 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1225" height="723" alt="Screenshot 2026-12-08 151833" src="https://github.com/user-attachments/assets/fd0f1bef-74a7-4fa0-9e15-052828ccddf7" />
+
+
+
 ### Normalize -> Pre-Processing Technique:
 
 1) Start -> Programs -> Weka-3-4 -> Weka-3-4
@@ -107,5 +116,9 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table with normalized values on Weka.
 
 ### OUTPUT:
+
+<img width="1215" height="722" alt="Screenshot 2026-12-08 151846" src="https://github.com/user-attachments/assets/ff6dab20-dcab-4f4f-b3ca-813b0ac4057c" />
+
+
 ### RESULT: 
   Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
